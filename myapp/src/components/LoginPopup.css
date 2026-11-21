@@ -1,0 +1,46 @@
+.login-popup {
+  position: absolute;
+  top: 0;
+  left: 110%;
+  background: white;
+  padding: 12px;
+  border-radius: 8px;
+  width: 160px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+  z-index: 10;
+}
+.login-popup {
+  animation: fadeSlide 0.2s ease-in-out;
+}
+
+@keyframes fadeSlide {
+  from {
+    opacity: 0;
+    transform: translateX(-5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+
+.popup-btn {
+  width: 100%;
+  padding: 8px;
+  margin: 6px 0;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+.employee {
+  background-color: #777e77;
+  color: white;
+}
+
+.admin {
+  background-color:#777e77 ;
+  color: white;
+}

@@ -1,0 +1,19 @@
+# Exclude node_modules from frontend and backend
+node_modules/
+
+# Exclude environment files
+.env
+.env.*
+!.env.example
+
+# Exclude build folders
+dist/
+build/
+
+# Exclude log files
+*.log
+npm-debug.log*
+
+# Exclude system files
+.DS_Store
+Thumbs.db
